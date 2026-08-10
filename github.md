@@ -12,7 +12,7 @@ date: 2026-08-10T02:28:30Z
 ## Screen map
 | Screen | Repo files |
 | --- | --- |
-| Rocket Portfolio.dc.html — About surface | app/page.tsx, public/images/amaro-headshot.jpeg |
-| Rocket Portfolio.dc.html — Experience surface | app/page.tsx |
-| Rocket Portfolio.dc.html — Projects surface | app/page.tsx |
-| Rocket Portfolio.dc.html — Contact surface | app/page.tsx, components/contact-card.tsx |
+| index.html — About surface | app/page.tsx, public/images/amaro-headshot.jpeg |
+| index.html — Experience surface | app/page.tsx |
+| index.html — Projects surface | app/page.tsx |
+| index.html — Contact surface | app/page.tsx, components/contact-card.tsx |
